@@ -1,0 +1,12 @@
+V3N0M 0.7.0 | LABS by MIWI
+Copyright 2026 MIWI Labs. All rights reserved.
+
+Personal use is free. You may install and run V3N0M on your own Windows devices for personal projects, learning and experimentation.
+
+Professional use for an employer, business or client requires an active subscription per user. CHF 4.90 per month or CHF 30 per year. Access for professional work lasts through the paid period. Keep your payment receipt as proof. The same installer serves both uses.
+
+Your work is yours. MIWI claims no rights in your inputs, projects or outputs. You may share, license and sell your work, including after cancellation. Third-party rights and the terms of your model providers still apply. Provider accounts and fees are separate.
+
+This license covers V3N0M itself. You may make the copies needed for installation and backup. You may not redistribute, resell, rebrand, sublicense or incorporate V3N0M or its assets into another product without written permission. Share the official download link instead. Mandatory rights under applicable law and third-party component licenses are unaffected.
+
+Review proposed edits and keep backups. Only send content you have permission to share with the selected providers. Contact ceo@miwilabs.ch for license questions or cancellation.
