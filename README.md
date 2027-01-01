@@ -15,6 +15,6 @@ Give multiple AI clients one brief, see who is working and inspect the proposed 
 
 ## Licensing
 
-Free for personal use. Professional use requires a subscription per user at CHF 4.90 monthly or CHF 30 annually. [Choose a subscription](https://miwilabs.ch/v3n0m#license). Keep your Stripe receipt as proof. Contact ceo@miwilabs.ch before renewal to cancel. MIWI claims no rights in what you make. You can sell your work. Provider terms and third-party rights still apply. Share the official link instead of redistributing V3N0M.
+Free for personal use. Professional use requires a subscription per user at CHF 4.90 monthly or CHF 30 annually. [Choose a subscription](https://v3n0m.miwilabs.ch/#license). Keep your Stripe receipt as proof. Contact ceo@miwilabs.ch before renewal to cancel. MIWI claims no rights in what you make. You can sell your work. Provider terms and third-party rights still apply. Share the official link instead of redistributing V3N0M.
 
 Report problems in Issues with your Windows and app versions. Omit API keys, private prompts and project files.
